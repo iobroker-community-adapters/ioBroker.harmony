@@ -37,7 +37,7 @@
     "@iobroker/eslint-config": "^2.3.4",
     "@iobroker/testing": "^6.3.4",
     "@types/node": "^22.20.7",
-    "@tsconfig/node22": "^22.0.6",
+    "@tsconfig/node22": "^22.0.7",
     "@types/debug": "^4.1.13",
     "rimraf": "^6.1.4",
     "source-map-support": "^0.5.21",
